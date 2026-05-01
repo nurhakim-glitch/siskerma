@@ -1,0 +1,9 @@
+# Block direct access to sensitive folders
+RewriteEngine On
+RewriteRule ^(config|includes)/ - [F,L]
+
+# Default index
+DirectoryIndex index.php
+
+# Disable directory listing
+Options -Indexes
